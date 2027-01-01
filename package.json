@@ -19,7 +19,7 @@
     "@angular/material": "22.3.5",
     "@angular/platform-browser": "22.3.4",
     "@deck.gl/core": "9.4.3",
-    "@deck.gl/geo-layers": "9.4.3",
+    "@deck.gl/geo-layers": "10.0.0",
     "@deck.gl/layers": "9.4.3",
     "@deck.gl/widgets": "9.4.3",
     "@deck.gl/extensions": "9.4.3",
